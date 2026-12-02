@@ -1,0 +1,35 @@
+/* Exercise 4.5: Contextual & Combinator Selectors */
+
+/* Descendant selector (space) */
+.product-panel p {
+  color: #334155;
+  margin: 8px 0;
+}
+
+/* Child selector (>) */
+.category-list > li {
+  font-weight: 700;
+  color: #005b52;
+  margin-bottom: 8px;
+}
+
+.category-list ul li {
+  font-weight: 400;
+  color: #475569;
+  margin-top: 4px;
+}
+
+/* Adjacent sibling selector (+) */
+.section-heading + p {
+  background-color: #ecfdf5;
+  border-left: 4px solid #10b981;
+  padding: 10px 14px;
+  color: #065f46;
+  font-weight: 600;
+}
+
+/* General sibling selector (~) */
+.section-heading ~ .extra-note {
+  color: #9a3412;
+  font-style: italic;
+}

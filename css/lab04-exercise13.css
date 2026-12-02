@@ -1,0 +1,44 @@
+/* Exercise 4.13: CSS Paragraphs */
+
+.para-editorial {
+  font-size: 16px;
+  line-height: 1.85;
+  text-align: justify;
+  text-indent: 32px;
+  color: #334155;
+  background-color: #f8fafc;
+  padding: 18px 22px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+.para-editorial::first-letter {
+  font-size: 36px;
+  font-weight: 700;
+  color: #005b52;
+  float: left;
+  line-height: 1;
+  margin-right: 8px;
+}
+
+.para-editorial::first-line {
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.align-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.align-box {
+  background-color: #fff7ed;
+  border: 1px solid #fed7aa;
+  border-radius: 6px;
+  padding: 12px;
+}
+
+.align-left { text-align: left; }
+.align-center { text-align: center; }
+.align-right { text-align: right; }

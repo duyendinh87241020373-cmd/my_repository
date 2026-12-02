@@ -1,0 +1,63 @@
+/* Exercise 4.7: Cascade & Specificity */
+
+/* 1. Source Order: quy tắc viết sau sẽ ghi đè khi cùng độ ưu tiên */
+.order-demo {
+  color: #dc2626;
+  background-color: #fee2e2;
+  padding: 12px 16px;
+  border-radius: 6px;
+}
+
+.order-demo {
+  color: #065f46;
+  background-color: #d1fae5;
+  font-weight: 600;
+}
+
+/* 2. Specificity: ID (0,1,0,0) > Class (0,0,1,0) > Element (0,0,0,1) */
+p.spec-item {
+  color: #6b7280;
+  border-left: 4px solid #9ca3af;
+  padding: 10px 14px;
+  background-color: #f9fafb;
+}
+
+.spec-class {
+  color: #1d4ed8 !important; /* minh họa độ ưu tiên cao hơn hoặc dùng ID */
+}
+
+p.spec-element {
+  color: #64748b;
+}
+
+.highlight-class {
+  color: #0369a1;
+  background-color: #e0f2fe;
+  padding: 10px 14px;
+  border-left: 4px solid #0284c7;
+}
+
+#winner-id {
+  color: #9a3412;
+  background-color: #ffedd5;
+  border-left: 4px solid #ea580c;
+  font-weight: 700;
+}
+
+.spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+.spec-table th,
+.spec-table td {
+  border: 1px solid #cbd5e1;
+  padding: 8px 12px;
+  text-align: left;
+}
+
+.spec-table th {
+  background-color: #f1f5f9;
+  color: #005b52;
+}

@@ -1,0 +1,31 @@
+/* Exercise 4.11: Font Properties */
+
+.font-serif {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 18px;
+}
+
+.font-sans {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 1rem;
+}
+
+.font-mono {
+  font-family: Consolas, 'Courier New', monospace;
+  font-size: 14px;
+  background-color: #f1f5f9;
+  padding: 6px 10px;
+  border-radius: 4px;
+}
+
+.size-em {
+  font-size: 1.35em;
+  font-weight: 700;
+  color: #005b52;
+}
+
+.style-italic {
+  font-style: italic;
+  font-weight: 500;
+  color: #475569;
+}

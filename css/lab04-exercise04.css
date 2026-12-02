@@ -1,0 +1,59 @@
+/* Exercise 4.4: Element, Class, ID, Grouping & Attribute Selectors */
+
+/* 1. Element selector */
+blockquote {
+  margin: 12px 0;
+  padding: 12px 16px;
+  background-color: #f8fafc;
+  border-left: 4px solid #64748b;
+}
+
+/* 2. Class selector */
+.highlight-tag {
+  display: inline-block;
+  background-color: #fef3c7;
+  color: #92400e;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.status-available {
+  color: #15803d;
+  font-weight: bold;
+}
+
+/* 3. ID selector */
+#special-banner {
+  background: #fff7ed;
+  border: 2px dashed #f36f21;
+  border-radius: 8px;
+  padding: 14px 18px;
+  color: #9a3412;
+  font-weight: 600;
+}
+
+/* 4. Grouping selector */
+.demo-title,
+.demo-subtitle {
+  color: #0f766e;
+  letter-spacing: 0.3px;
+}
+
+/* 5. Attribute selectors */
+a[target="_blank"] {
+  color: #1d4ed8;
+  text-decoration: underline;
+  font-weight: 600;
+}
+
+input[type="text"] {
+  padding: 8px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  width: 240px;
+}
+
+input[required] {
+  border-left: 4px solid #ee4d2d;
+}

@@ -1,0 +1,41 @@
+/* Exercise 4.9: Borders, Margins, and Padding (CSS Box Model) */
+
+.box-wrapper {
+  background-color: #fef3c7;
+  border: 1px dashed #d97706;
+  padding: 4px;
+  border-radius: 8px;
+}
+
+.box-demo {
+  background-color: #dbeafe;
+  border: 6px solid #1d4ed8;
+  padding: 24px;
+  margin: 24px;
+  color: #1e3a8a;
+  font-weight: 600;
+  border-radius: 6px;
+}
+
+.box-sizing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+  margin-top: 14px;
+}
+
+.box-content {
+  width: 260px;
+  padding: 20px;
+  border: 5px solid #ee4d2d;
+  background-color: #fff7ed;
+  box-sizing: content-box;
+}
+
+.box-border {
+  width: 260px;
+  padding: 20px;
+  border: 5px solid #005b52;
+  background-color: #ecfdf5;
+  box-sizing: border-box;
+}

@@ -1,0 +1,38 @@
+/* Exercise 4.12: Text Styling & Colors */
+
+.text-shadow-title {
+  font-size: 24px;
+  color: #005b52;
+  text-shadow: 2px 2px 6px rgba(0, 91, 82, 0.25);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+
+.price-compare {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  font-size: 18px;
+}
+
+.price-sale {
+  color: rgb(238, 77, 45);
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.price-old {
+  color: #9ca3af;
+  text-decoration: line-through;
+}
+
+.badge-hsl {
+  display: inline-block;
+  background-color: hsl(174, 100%, 18%);
+  color: #ffffff;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 13px;
+  text-transform: capitalize;
+  word-spacing: 3px;
+}
