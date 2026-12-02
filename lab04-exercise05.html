@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 4.5 - Contextual Selectors</title>
+  <link rel="stylesheet" href="css/lab04-common.css">
+  <link rel="stylesheet" href="css/lab04-exercise05.css">
+</head>
+<body>
+  <nav class="topbar">
+    <a href="index.html">&larr; Quay lại Trang chủ Portfolio</a>
+    <div class="topbar-nav">
+      <a href="lab04-exercise04.html">&larr; Bài 4.4</a>
+      <span class="badge-lab">Exercise 4.5</span>
+      <a href="lab04-exercise06.html">Bài 4.6 &rarr;</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <h1>Exercise 4.5: Contextual &amp; Combinator Selectors</h1>
+    <p>Bộ chọn theo ngữ cảnh: Hậu duệ (<code>A B</code>), Con trực tiếp (<code>A &gt; B</code>), Anh em liền kề (<code>A + B</code>), Anh em cùng cấp (<code>A ~ B</code>)</p>
+  </header>
+
+  <main class="container">
+    <section class="card product-panel">
+      <h2>1. Descendant &amp; Child Selectors</h2>
+      <p>Đoạn văn này nằm bên trong <code>.product-panel</code> nên nhận quy tắc <code>.product-panel p</code>.</p>
+      <ul class="category-list">
+        <li>Mỹ phẩm &amp; Làm đẹp (Con trực tiếp: in đậm xanh)
+          <ul>
+            <li>Son môi Velvet (Cháu: chữ thường)</li>
+            <li>Kem chống nắng SPF50</li>
+          </ul>
+        </li>
+        <li>Phụ kiện công nghệ (Con trực tiếp: in đậm xanh)
+          <ul>
+            <li>Tai nghe không dây</li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2 class="section-heading">2. Sibling Selectors (<code>+</code> và <code>~</code>)</h2>
+      <p>Đoạn văn đứng ngay sau <code>.section-heading</code> nên được tô nền xanh nhạt bởi <code>.section-heading + p</code>.</p>
+      <p class="extra-note">Đoạn ghi chú cùng cấp nhận chữ nghiêng màu cam nâu từ <code>.section-heading ~ .extra-note</code>.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    Đinh Phạm Mỹ Duyên (87241020373) — Lab 04: CSS Cơ Bản
+  </footer>
+</body>
+</html>

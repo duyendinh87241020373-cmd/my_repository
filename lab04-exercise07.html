@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 4.7 - The Cascade and Specificity</title>
+  <link rel="stylesheet" href="css/lab04-common.css">
+  <link rel="stylesheet" href="css/lab04-exercise07.css">
+</head>
+<body>
+  <nav class="topbar">
+    <a href="index.html">&larr; Quay lại Trang chủ Portfolio</a>
+    <div class="topbar-nav">
+      <a href="lab04-exercise06.html">&larr; Bài 4.6</a>
+      <span class="badge-lab">Exercise 4.7</span>
+      <a href="lab04-exercise08.html">Bài 4.8 &rarr;</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <h1>Exercise 4.7: The Cascade and Specificity</h1>
+    <p>Kiểm tra cơ chế xếp tầng (Cascade) và độ đặc hiệu (Specificity) khi có xung đột quy tắc CSS</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>1. Thứ tự nguồn (Source Order)</h2>
+      <div class="order-demo">
+        Khối này có 2 quy tắc <code>.order-demo</code> cùng độ ưu tiên: quy tắc viết sau (nền xanh ngọc) đã ghi đè quy tắc viết trước (nền đỏ).
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>2. So sánh độ ưu tiên (Specificity)</h2>
+      <p id="winner-id" class="highlight-class spec-element">
+        Phần tử này có cả Element (<code>p.spec-element</code>), Class (<code>.highlight-class</code>) và ID (<code>#winner-id</code>) — Kết quả: <strong>ID thắng</strong> (màu cam đậm).
+      </p>
+      <p style="color: #7e22ce; background-color: #f3e8ff; padding: 10px 14px; border-left: 4px solid #9333ea; font-weight: 700;" id="winner-id" class="highlight-class">
+        Phần tử này có thêm <strong>Inline Style</strong> — Kết quả: <strong>Inline thắng cả ID</strong> (màu tím).
+      </p>
+
+      <table class="spec-table">
+        <thead>
+          <tr>
+            <th>Loại Selector</th>
+            <th>Trọng số</th>
+            <th>Ví dụ</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Inline Style</td><td>1000</td><td><code>style="color: purple;"</code></td></tr>
+          <tr><td>ID Selector</td><td>100</td><td><code>#winner-id</code></td></tr>
+          <tr><td>Class / Pseudo-class</td><td>10</td><td><code>.highlight-class</code></td></tr>
+          <tr><td>Element / Type</td><td>1</td><td><code>p</code></td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    Đinh Phạm Mỹ Duyên (87241020373) — Lab 04: CSS Cơ Bản
+  </footer>
+</body>
+</html>

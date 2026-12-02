@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 4.3 - External Style Sheets</title>
+  <link rel="stylesheet" href="css/lab04-exercise03.css">
+</head>
+<body>
+  <nav class="topbar">
+    <a href="index.html">&larr; Quay lại Trang chủ Portfolio</a>
+    <div class="topbar-nav">
+      <a href="lab04-exercise02.html">&larr; Bài 4.2</a>
+      <span class="badge-lab">Exercise 4.3</span>
+      <a href="lab04-exercise04.html">Bài 4.4 &rarr;</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <h1>Exercise 4.3: External Style Sheets</h1>
+    <p>Tách toàn bộ CSS sang file riêng <code>css/lab04-exercise03.css</code> và liên kết bằng thẻ <code>&lt;link&gt;</code></p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>So sánh 3 phương pháp nhúng CSS (4.1 – 4.3)</h2>
+      <p>
+        External Style Sheet là chuẩn thực hành tốt nhất trong phát triển web và thương mại điện tử vì tách biệt hoàn toàn cấu trúc (HTML) và giao diện (CSS), cho phép nhiều trang dùng chung một file CSS và tận dụng bộ nhớ đệm (browser cache).
+      </p>
+      <div class="compare-grid">
+        <div class="compare-item">
+          <h3>4.1 Inline CSS</h3>
+          <p>Viết trong thuộc tính <code>style</code>. Ưu tiên cao nhất nhưng khó bảo trì.</p>
+        </div>
+        <div class="compare-item">
+          <h3>4.2 Embedded CSS</h3>
+          <p>Viết trong thẻ <code>&lt;style&gt;</code> ở <code>&lt;head&gt;</code>. Chỉ áp dụng cho 1 trang.</p>
+        </div>
+        <div class="compare-item">
+          <h3>4.3 External CSS</h3>
+          <p>Tách thành file <code>.css</code> riêng, tái sử dụng toàn website, chuẩn dự án thực tế.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Đinh Phạm Mỹ Duyên (87241020373) — Lab 04: CSS Cơ Bản
+  </footer>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 4.4 - CSS Selectors</title>
+  <link rel="stylesheet" href="css/lab04-common.css">
+  <link rel="stylesheet" href="css/lab04-exercise04.css">
+</head>
+<body>
+  <nav class="topbar">
+    <a href="index.html">&larr; Quay lại Trang chủ Portfolio</a>
+    <div class="topbar-nav">
+      <a href="lab04-exercise03.html">&larr; Bài 4.3</a>
+      <span class="badge-lab">Exercise 4.4</span>
+      <a href="lab04-exercise05.html">Bài 4.5 &rarr;</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <h1>Exercise 4.4: CSS Selectors (Element, Class, ID, Attribute)</h1>
+    <p>Minh họa các bộ chọn cơ bản và bộ chọn theo thuộc tính trong CSS</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2 class="demo-title">1. Element, Class &amp; ID Selectors</h2>
+      <p class="demo-subtitle">Áp dụng bộ chọn nhóm <code>.demo-title, .demo-subtitle</code> cho cả tiêu đề và mô tả.</p>
+      <blockquote>
+        Thẻ <code>&lt;blockquote&gt;</code> được định dạng bằng <strong>Element Selector</strong>.
+      </blockquote>
+      <p>
+        Sản phẩm hiện đang <span class="status-available">Còn hàng</span> với nhãn <span class="highlight-tag">Flash Sale</span> (dùng <strong>Class Selector</strong>).
+      </p>
+      <div id="special-banner">
+        Khối thông báo này sử dụng ID Selector <code>#special-banner</code> với viền nét đứt màu cam.
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>2. Attribute Selectors</h2>
+      <p>
+        Liên kết mở tab mới (<code>a[target="_blank"]</code>):
+        <a href="https://shopee.vn" target="_blank" rel="noopener noreferrer">Khảo sát Shopee Việt Nam</a>
+      </p>
+      <p>
+        Ô nhập liệu có thuộc tính <code>required</code> được đánh dấu viền trái màu đỏ cam:
+      </p>
+      <input type="text" placeholder="Nhập tên sản phẩm..." required>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    Đinh Phạm Mỹ Duyên (87241020373) — Lab 04: CSS Cơ Bản
+  </footer>
+</body>
+</html>

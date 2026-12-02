@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 4.8 - CSS Inheritance</title>
+  <link rel="stylesheet" href="css/lab04-common.css">
+  <link rel="stylesheet" href="css/lab04-exercise08.css">
+</head>
+<body>
+  <nav class="topbar">
+    <a href="index.html">&larr; Quay lại Trang chủ Portfolio</a>
+    <div class="topbar-nav">
+      <a href="lab04-exercise07.html">&larr; Bài 4.7</a>
+      <span class="badge-lab">Exercise 4.8</span>
+      <a href="lab04-exercise09.html">Bài 4.9 &rarr;</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <h1>Exercise 4.8: CSS Inheritance</h1>
+    <p>Tìm hiểu thuộc tính nào tự động kế thừa từ phần tử cha và cách dùng từ khóa <code>inherit</code></p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Minh họa tính kế thừa (Inheritance)</h2>
+      <div class="parent-box">
+        <strong>Phần tử cha (<code>.parent-box</code>):</strong> Thiết lập font Georgia, màu chữ xanh ngọc, viền 3px và padding 18px.
+        <p class="child-default">
+          <strong>Phần tử con mặc định:</strong> Tự động kế thừa <code>color</code> và <code>font-family</code> từ cha, nhưng <em>không</em> kế thừa <code>border</code> hay <code>padding</code>.
+        </p>
+        <div class="child-forced">
+          <strong>Phần tử con dùng <code>inherit</code>:</strong> Khai báo <code>border: inherit; padding: inherit;</code> nên nhận lại đúng đường viền và khoảng đệm của cha.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    Đinh Phạm Mỹ Duyên (87241020373) — Lab 04: CSS Cơ Bản
+  </footer>
+</body>
+</html>

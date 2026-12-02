@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 4.6 - Pseudo Selectors and Lists</title>
+  <link rel="stylesheet" href="css/lab04-common.css">
+  <link rel="stylesheet" href="css/lab04-exercise06.css">
+</head>
+<body>
+  <nav class="topbar">
+    <a href="index.html">&larr; Quay lại Trang chủ Portfolio</a>
+    <div class="topbar-nav">
+      <a href="lab04-exercise05.html">&larr; Bài 4.5</a>
+      <span class="badge-lab">Exercise 4.6</span>
+      <a href="lab04-exercise07.html">Bài 4.7 &rarr;</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <h1>Exercise 4.6: Pseudo Selectors and Lists</h1>
+    <p>Định dạng trạng thái liên kết (<code>:link</code>, <code>:visited</code>, <code>:hover</code>, <code>:active</code>) và danh sách (<code>:first-child</code>, <code>:nth-child</code>)</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>1. Pseudo-classes cho liên kết (LVHA)</h2>
+      <p>Di chuột hoặc nhấn giữ vào các nút danh mục bên dưới để kiểm tra hiệu ứng <code>:hover</code> và <code>:active</code>:</p>
+      <ul class="pseudo-links">
+        <li><a href="#fashion">Thời trang nữ</a></li>
+        <li><a href="#cosmetics">Mỹ phẩm chính hãng</a></li>
+        <li><a href="#tech">Thiết bị điện tử</a></li>
+        <li><a href="#home">Đời sống &amp; Nhà cửa</a></li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>2. Định dạng danh sách với <code>:first-child</code> và <code>:nth-child(even)</code></h2>
+      <ol class="styled-list">
+        <li>Mục đầu tiên (<code>:first-child</code>): Nổi bật chữ đỏ cam</li>
+        <li>Mục thứ hai (<code>:nth-child(even)</code>): Nền xám nhạt</li>
+        <li>Mục thứ ba: Nền mặc định, đổi vàng khi di chuột</li>
+        <li>Mục thứ tư (<code>:nth-child(even)</code>): Nền xám nhạt</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    Đinh Phạm Mỹ Duyên (87241020373) — Lab 04: CSS Cơ Bản
+  </footer>
+</body>
+</html>

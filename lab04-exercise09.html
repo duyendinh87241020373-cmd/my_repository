@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 4.9 - Borders, Margins, and Padding</title>
+  <link rel="stylesheet" href="css/lab04-common.css">
+  <link rel="stylesheet" href="css/lab04-exercise09.css">
+</head>
+<body>
+  <nav class="topbar">
+    <a href="index.html">&larr; Quay lại Trang chủ Portfolio</a>
+    <div class="topbar-nav">
+      <a href="lab04-exercise08.html">&larr; Bài 4.8</a>
+      <span class="badge-lab">Exercise 4.9</span>
+      <a href="lab04-exercise10.html">Bài 4.10 &rarr;</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <h1>Exercise 4.9: Borders, Margins, and Padding</h1>
+    <p>Thực hành mô hình hộp CSS Box Model: Content, Padding, Border, Margin và <code>box-sizing</code></p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>1. Cấu trúc CSS Box Model</h2>
+      <p>Vùng vàng là khoảng <strong>Margin (24px)</strong> đẩy khối ra khỏi khung ngoài; viền xanh đậm là <strong>Border (6px)</strong>; khoảng đệm bên trong là <strong>Padding (24px)</strong>.</p>
+      <div class="box-wrapper">
+        <div class="box-demo">
+          Nội dung (Content) — Margin: 24px | Border: 6px | Padding: 24px
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>2. So sánh <code>content-box</code> và <code>border-box</code> (cùng <code>width: 260px</code>)</h2>
+      <div class="box-sizing-grid">
+        <div class="box-content">
+          <strong>content-box:</strong> Tổng chiều rộng thực tế = 260 + 40 (padding) + 10 (border) = <strong>310px</strong>.
+        </div>
+        <div class="box-border">
+          <strong>border-box:</strong> Tổng chiều rộng cố định đúng <strong>260px</strong> (đã bao gồm padding và border).
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    Đinh Phạm Mỹ Duyên (87241020373) — Lab 04: CSS Cơ Bản
+  </footer>
+</body>
+</html>
